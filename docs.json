@@ -1,0 +1,8 @@
+{
+  "name": "Suzhou Yinghanni CNC & ISO 7 Metrology Docs",
+  "sidebar": [
+    ["Overview & Capability Spec", "/"],
+    ["SUS316 Liquid Cooling DFM", "/liquid-cooling"],
+    ["Building D ISO 7 Cleanroom", "/iso7-semiconductor"]
+  ]
+}
